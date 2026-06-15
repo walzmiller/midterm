@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Apply to Camp Walt Whitman</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="campfavicon.png">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="assets/ww_logo.png" alt="Camp Walt Whitman Logo" />
+        </div>
+
+        <div class="navigation">
+            <a href="index.html">Home</a>
+            <a href="positions.html">Positions</a>
+            <a href="apply.html">Application</a>
+        </div>
+    </nav>
+
+    <header class="masthead">
+
+        <h1 class="site-title centeredText">
+            Camp Walt Whitman Staff Application
+        </h1>
+
+    </header>
+
+    <main class="application-page">
+
+        <section class="intro-section">
+            <h2>Join the Camp Walt Whitman Team</h2>
+
+            <p>
+                Ready for an unforgettable summer? Apply to become a part of
+                the Camp Walt Whitman staff and help create meaningful experiences
+                for campers while building leadership skills, friendships,
+                and memories.
+            </p>
+        </section>
+
+        <form method="get">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullName">
+                    Full Name
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        required
+                        placeholder="Enter full name"
+                    >
+                </label>
+
+                <label for="email">
+                    Email Address
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                        placeholder="example@email.com"
+                    >
+                </label>
+
+                <label for="phone">
+                    Phone Number
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        required
+                        placeholder="(555) 555-5555"
+                    >
+                </label>
+
+                <label for="age">
+                    Age
+                    <input
+                        type="number"
+                        id="age"
+                        name="age"
+                        min="18"
+                        required
+                    >
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Position Applying For</legend>
+
+                <label for="position">
+                    Select Your Preferred Position
+                    <select id="position" name="position" required>
+                        <option value="">Choose One</option>
+                        <option value="waterfront">Waterfront Staff</option>
+                        <option value="campcraft">Camp Craft</option>
+                        <option value="counselor">Cabin Counselor</option>
+                        <option value="kitchen">Kitchen Crew</option>
+                        <option value="wakesports">Wakesports Instructor</option>
+                    </select>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Certifications & Skills</legend>
+
+                <input type="checkbox" id="lifeguard" name="skills" value="lifeguard">
+                <label for="lifeguard">Lifeguard Certified</label>
+
+                <input type="checkbox" id="cpr" name="skills" value="cpr">
+                <label for="cpr">CPR Certified</label>
+
+                <input type="checkbox" id="boating" name="skills" value="boating">
+                <label for="boating">Boating Experience</label>
+
+                <input type="checkbox" id="leadership" name="skills" value="leadership">
+                <label for="leadership">Leadership Experience</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Previous Camp Experience</legend>
+
+                <input type="radio" id="yesCamp" name="experience" value="yes">
+                <label for="yesCamp">Yes</label>
+
+                <input type="radio" id="noCamp" name="experience" value="no">
+                <label for="noCamp">No</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Summer Availability</legend>
+
+                <label for="startDate">
+                    Available Start Date
+                    <input
+                        type="date"
+                        id="startDate"
+                        name="startDate"
+                    >
+                </label>
+
+                <label for="endDate">
+                    Available End Date
+                    <input
+                        type="date"
+                        id="endDate"
+                        name="endDate"
+                    >
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Why Do You Want to Work at Camp Walt Whitman?</legend>
+
+                <label for="comments">
+                    Tell us about yourself
+                    <textarea
+                        id="comments"
+                        name="comments"
+                        placeholder="Tell us about yourself, your experience, and why you'd be a great fit for camp..."
+                    ></textarea>
+                </label>
+            </fieldset>
+
+            <button type="submit">
+                Submit Application
+            </button>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

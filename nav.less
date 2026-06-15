@@ -1,0 +1,33 @@
+nav {
+    background-color: @nav-color;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 35px;
+    border-bottom: 4px solid @accent-color;
+
+    .logo img {
+        height: 50px;
+    }
+
+    .navigation {
+        display: flex;
+        gap: 30px;
+
+        a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+
+            &:hover {
+                color: #d8b26e;
+            }
+        }
+    }
+
+    @media (max-width: @mobile-width) {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
